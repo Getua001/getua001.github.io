@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>HOKAGE LIN</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(180deg, #050505, #0a0f1f);
+    color: #e5e7eb;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Штормовой шум */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("https://grainy-gradients.vercel.app/noise.svg");
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    padding: 90px 20px;
+}
+
+h1 {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 0 35px rgba(99,102,241,0.6);
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    opacity: 0.6;
+    margin-bottom: 60px;
+}
+
+.link {
+    display: block;
+    max-width: 340px;
+    margin: 20px auto;
+    padding: 18px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #e5e7eb;
+    text-decoration: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #111827, #020617);
+    border: 1px solid rgba(99,102,241,0.35);
+    box-shadow: 0 0 35px rgba(99,102,241,0.15);
+    transition: 0.3s;
+}
+
+.link:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 55px rgba(99,102,241,0.6);
+}
+
+/* Музыка */
+.music-btn {
+    margin-top: 45px;
+    padding: 12px 28px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    background: transparent;
+    color: #6366f1;
+    border: 1px solid #6366f1;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.music-btn:hover {
+    background: #6366f1;
+    color: #020617;
+}
+
+/* Скрытая ссылка */
+.footer {
+    margin-top: 90px;
+    font-size: 8px;
+    opacity: 0.12;
+}
+
+.footer a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>HOKAGE LIN</h1>
+    <div class="subtitle">NO HYPE • ONLY STORM</div>
+
+    <a class="link" href="https://www.tiktok.com/@oxotasex" target="_blank">TIKTOK</a>
+    <a class="link" href="https://t.me/W1E1h11" target="_blank">TELEGRAM</a>
+    <a class="link" href="https://t.me/getua001" target="_blank">TG CHANNEL</a>
+
+    <button class="music-btn" onclick="playMusic()">ENABLE STORM</button>
+
+    <div class="footer">
+        <a href="https://www.youtube.com/watch?v=tVA7u5jGubY" target="_blank">нюдцы</a>
+    </div>
+</div>
+
+<audio id="bgmusic" loop>
+    <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Monplaisir/Single/Monplaisir_-_Dark_Trap.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+    document.getElementById("bgmusic").play();
+}
+</script>
+
+</body>
+</html>
