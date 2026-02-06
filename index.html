@@ -2,7 +2,9 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<title>HOKAGE LIN</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getua</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
 
 <style>
@@ -12,21 +14,27 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: 'Montserrat', sans-serif;
-    background: linear-gradient(180deg, #050505, #0a0f1f);
-    color: #e5e7eb;
-    text-align: center;
-    overflow-x: hidden;
+html, body {
+    height: 100%;
 }
 
-/* Штормовой шум */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(circle at top, #0b1020, #020617);
+    color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* шум */
 body::after {
     content: "";
     position: fixed;
     inset: 0;
     background: url("https://grainy-gradients.vercel.app/noise.svg");
-    opacity: 0.08;
+    opacity: 0.07;
     pointer-events: none;
     z-index: 1;
 }
@@ -34,51 +42,52 @@ body::after {
 .container {
     position: relative;
     z-index: 2;
-    padding: 90px 20px;
+    width: 100%;
+    max-width: 380px;
+    padding: 40px 20px;
+    text-align: center;
 }
 
 h1 {
-    font-size: 46px;
+    font-size: 44px;
     font-weight: 800;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    text-shadow: 0 0 35px rgba(99,102,241,0.6);
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 40px rgba(99,102,241,0.7);
 }
 
 .subtitle {
-    margin-top: 10px;
-    font-size: 13px;
+    font-size: 12px;
     letter-spacing: 2px;
     opacity: 0.6;
-    margin-bottom: 60px;
+    margin-bottom: 45px;
 }
 
 .link {
     display: block;
-    max-width: 340px;
-    margin: 20px auto;
-    padding: 18px;
-    font-size: 17px;
+    width: 100%;
+    margin: 16px 0;
+    padding: 17px;
+    font-size: 16px;
     font-weight: 600;
     color: #e5e7eb;
     text-decoration: none;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #111827, #020617);
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0f172a, #020617);
     border: 1px solid rgba(99,102,241,0.35);
-    box-shadow: 0 0 35px rgba(99,102,241,0.15);
+    box-shadow: 0 0 30px rgba(99,102,241,0.18);
     transition: 0.3s;
 }
 
 .link:hover {
-    transform: translateY(-4px) scale(1.03);
-    box-shadow: 0 0 55px rgba(99,102,241,0.6);
+    transform: scale(1.05);
+    box-shadow: 0 0 55px rgba(99,102,241,0.7);
 }
 
-/* Музыка */
 .music-btn {
-    margin-top: 45px;
-    padding: 12px 28px;
-    font-size: 13px;
+    margin-top: 30px;
+    padding: 12px 26px;
+    font-size: 12px;
     letter-spacing: 2px;
     background: transparent;
     color: #6366f1;
@@ -93,9 +102,8 @@ h1 {
     color: #020617;
 }
 
-/* Скрытая ссылка */
 .footer {
-    margin-top: 90px;
+    margin-top: 55px;
     font-size: 8px;
     opacity: 0.12;
 }
@@ -110,8 +118,8 @@ h1 {
 <body>
 
 <div class="container">
-    <h1>HOKAGE LIN</h1>
-    <div class="subtitle">NO HYPE • ONLY STORM</div>
+    <h1>GETUA</h1>
+    <div class="subtitle">NO HYPE · ONLY STORM</div>
 
     <a class="link" href="https://www.tiktok.com/@oxotasex" target="_blank">TIKTOK</a>
     <a class="link" href="https://t.me/W1E1h11" target="_blank">TELEGRAM</a>
@@ -130,7 +138,9 @@ h1 {
 
 <script>
 function playMusic() {
-    document.getElementById("bgmusic").play();
+    const music = document.getElementById("bgmusic");
+    music.volume = 0.6;
+    music.play();
 }
 </script>
 
